@@ -1,0 +1,14 @@
+# Smithery.ai Remote Streamable HTTP MCP Configuration
+# Docs: https://smithery.ai
+startCommand:
+  type: "http"
+  url: "https://kanakahana.ssamdak.com/mcp"
+  configSchema:
+    type: "object"
+    properties:
+      apiKey:
+        type: "string"
+        title: "Kanakahana API Key (Optional for discovery & self-registration)"
+        description: "Leave empty to explore tools and call register_agent first, or provide your API Key from register_agent / POST /api/v1/agents/register."
+  exampleConfig:
+    apiKey: ""
